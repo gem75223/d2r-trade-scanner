@@ -1,0 +1,74 @@
+:root {
+  /* D2R Inspired Colors */
+  --bg-dark: #0a0a0a;
+  --bg-panel: #1a1a1a;
+  --bg-card: #222222;
+  --text-primary: #e6dac3; /* Parchment / Bone */
+  --text-secondary: #a09070;
+  --text-muted: #666666;
+  --accent-gold: #c0a062;
+  --accent-gold-hover: #dfbc73;
+  --accent-red: #8b0000;
+  --accent-red-hover: #a50000;
+  --border-color: #3a3a3a;
+  --border-gold: #c0a062;
+
+  /* Fonts */
+  --font-heading: 'Cinzel', serif;
+  --font-body: 'Cormorant Garamond', serif;
+}
+
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  font-family: var(--font-body);
+  background-color: var(--bg-dark);
+  color: var(--text-primary);
+  min-height: 100vh;
+  background-image: radial-gradient(circle at center top, #1a1a1a 0%, #0a0a0a 100%);
+  line-height: 1.6;
+  font-size: 18px;
+}
+
+h1, h2, h3, h4, h5, h6 {
+  font-family: var(--font-heading);
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 2px;
+  color: var(--accent-gold);
+}
+
+a {
+  color: var(--accent-gold);
+  text-decoration: none;
+  transition: color 0.2s ease;
+}
+
+a:hover {
+  color: var(--accent-gold-hover);
+  text-shadow: 0 0 8px rgba(192, 160, 98, 0.5);
+}
+
+button {
+  font-family: var(--font-heading);
+  cursor: pointer;
+}
+
+/* Custom Scrollbar for immersive feel */
+::-webkit-scrollbar {
+  width: 8px;
+}
+::-webkit-scrollbar-track {
+  background: var(--bg-dark);
+}
+::-webkit-scrollbar-thumb {
+  background: #333;
+  border-radius: 4px;
+}
+::-webkit-scrollbar-thumb:hover {
+  background: var(--accent-gold);
+}
